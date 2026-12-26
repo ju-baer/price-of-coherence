@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen2.5-0.5B-Instruct", "run_id": "audit_Qwen2.5-0.5B-Instruct", "test": {"E": 0.04905730966035086, "D": 0.016623525224751346, "V": 0.03243378443559951, "D_polytope": 0.016623525224751346, "answer_mass": 0.9242836236953735, "n_bundles": 300}, "seconds": 59.89495253562927}

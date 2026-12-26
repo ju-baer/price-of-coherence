@@ -1,0 +1,1 @@
+{"model": "HuggingFaceTB/SmolLM2-360M-Instruct", "run_id": "audit_SmolLM2-360M-Instruct", "test": {"E": 0.09253090157082036, "D": 0.017643834085256608, "V": 0.07488706748556376, "D_polytope": 0.017643834085256608, "answer_mass": 0.7185020446777344, "n_bundles": 300}, "seconds": 42.02889060974121}
